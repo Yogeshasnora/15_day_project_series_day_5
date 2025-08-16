@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>💸 3D Currency Converter </title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="wrap">
+  <section class="card tilt" id="card">
+    <div class="header">
+      <div>
+        <div class="badge">REAL‑TIME Converter </div>
+        <h1>Currency Converter</h1>
+        <div class="sub">Live rates manually updated</div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <!-- LEFT: From -->
+      <div class="panel">
+        <div class="row">
+          <div class="flag" id="flag-from"></div>
+          <div class="select">
+            <select id="ccy-from"></select>
+          </div>
+        </div>
+        <div class="row">
+          <div style="width:36px"></div>
+          <input type="number" id="amount" placeholder="Enter amount" value="100" min="0" step="0.01"/>
+        </div>
+      </div>
+
+      <!-- RIGHT: To -->
+      <div class="panel">
+        <div class="row">
+          <div class="flag" id="flag-to"></div>
+          <div class="select">
+            <select id="ccy-to"></select>
+          </div>
+        </div>
+        <div class="row">
+          <div style="width:36px"></div>
+          <div>
+            <div class="rate" id="rate-text">Rate —</div>
+            <div class="big" id="result">—</div>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="swap" id="swapBtn" title="Swap currencies">⇄ Swap</button>
+          <div class="rate" id="updated-at"></div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
+
+
